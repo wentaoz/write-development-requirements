@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用开发需求文档"
+  short_description: "按实际功能和流程编写、评审及更新开发需求文档，适用于产品、运营活动和三方接入"
+  default_prompt: "使用 $write-development-requirements，根据我的需求描述和资料编写一份开发需求文档。"
